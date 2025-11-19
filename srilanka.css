@@ -1,0 +1,972 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: none;
+    list-style: none;
+    text-decoration: none;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+.header1{
+    background-color:black;
+    width: 100vw;
+    height: 9vh;
+    color: white;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+    z-index: 100;
+}
+.h1ul li{
+    display: flex;
+    gap: 10px;
+}
+.h1ul li{
+    float: left;
+    position: relative;
+}
+.h1ul li a:hover{
+    background-color: aqua;
+    border-width:20px ;
+    border: 2px solid aqua;
+}
+i{
+    padding-left: 4px;
+}
+.dropdown1{
+    /* color:#fff; */
+    width: 100px;
+    left: 0;
+    /* align-items: center; */
+    position: absolute;
+    padding-left: 20px;
+    display: none;
+    top: 100%;
+    transform:translateY(-10px) ;
+}
+.dropdown1 li a{
+    /* color: antiquewhite; */
+    display:block;
+    padding: 12px 16px;
+    color:blue;
+    background-color:black;
+
+}
+li a:hover .dropdown1{
+    display: initial;
+}
+
+.header2{
+    background-color:white;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    border-bottom: 1px solid white;
+    position: fixed;
+    /* top: 0%; */
+    width: 100vw;
+    z-index: 100;
+}
+.ulh2 li a{
+    /* background-color: none; */
+    color: black;
+
+}
+
+.mobile-head{
+    width:100vw;
+    height: 15vh;
+    display: none;
+}
+
+.mobile-navlinks{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    height: 5vh;
+}
+
+.mobile-navlinks ul{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobile-navlinks ul li a{
+    color: white;
+}
+
+.mobile-navlinks ul li a:hover{
+    color: black;
+    background-color: blue;
+}
+
+.mobile-main-head{
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    align-items: center;
+}
+
+.bars{
+    width: 40px;
+    height: 30px;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 5px 5px 5px solid white;
+}
+
+.bars i{
+    color: gray;
+}
+img{
+    width: 200px;
+
+}
+ul li a{
+    color: white;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+.center{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+.back-img{
+    background-image: url(assets/IMG-20241007-WA0001.jpg);
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.head-text{
+    position: absolute;
+    top: 35%;
+    left: 25%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    /* font-family: verdana; */
+    
+
+}
+
+.head-text h1{
+    color: white;
+    font-size: 4rem;
+    text-align: center;
+    padding-bottom: 30px;
+ 
+
+}
+.span1{
+    display: flex;
+}
+.span1 input{
+    width: 25vw;
+    height: 45px;
+    border: 1px solid whitesmoke;
+    font-size: 20px;
+    
+}
+.span1 button{
+    background-color: rgb(13, 213, 13);
+    width: 10vw;
+    font-size: 20px;
+    color: whitesmoke;
+    border: none;
+}
+.container{
+    width: 100vw;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family: verdana;
+    /* padding-top: 90px; */
+    font-size: 25px;
+    margin: 4%;
+}
+.container h4{
+    font-family: arial;
+    font-size: 60px;
+
+}
+
+.small-grid{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    font-family:verdana;
+    margin-top: 4%;
+    width: 100vw;
+    height: 70vh;
+    margin-bottom: 10%;
+    gap: 20px;
+    display: none;
+}
+
+
+
+.first-con-img{
+    width: 27vw;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./assets/sri-lankan-visa.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.first-con h1{
+    align-items: center;
+    
+}
+.second-con-img{
+    width: 27vw;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./assets/IMG_9810\ \(1\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.second-con h1{
+    align-items: center;
+    align-items: center;
+}
+
+.third-con-img{
+    width: 27vw;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./assets/banner_Golden_Paradise_Visa.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.third-con h1{
+    align-items: center;
+    align-items: center;
+}
+.mobile-main2{
+    display: none;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns:  1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    "grid1 grid1 grid2 grid3"
+    "grid1 grid1 grid2 grid3"
+    "grid1 grid1 grid4 grid4"
+    "grid5 grid6 grid4 grid4"
+    "grid5 grid6 grid8 grid8"
+    "grid7 grid7 grid8 grid8"
+    "grid7 grid7 grid8 grid8";
+    gap: 10px;
+    height: 200vh;
+    margin-bottom: 30px;
+
+}
+.grid1{
+    grid-area:grid1;
+    background-image: url(assets/grid1.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+
+}
+.grid2{
+    grid-area: grid2;
+    background-image: url(assets/grid2.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+.grid3{
+    grid-area: grid3;
+    background-image: url(assets/grid3.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    
+}
+.grid4{ 
+    grid-area: grid4;
+    background-image: url(assets/grid4.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+.grid5{
+    grid-area: grid5;
+    background-image: url(assets/grid5.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+}
+.grid6{ 
+    grid-area: grid6;
+    background-image: url(assets/grid6.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+} 
+.grid7{ 
+    grid-area: grid7;
+    background-image: url(assets/grid7.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+} 
+.grid8{ 
+    grid-area: grid8;
+    background-image: url(assets/grid8.png);
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+} 
+.main2{
+    margin-bottom: 150px;
+    margin-top: 90px;
+    display: flex;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* gap: 50px; */
+    font-size: 25px;
+    font-family: verdana;
+}
+
+.island{
+    text-align: center;
+}
+
+.island p{
+  text-align: center;  
+}
+
+.button-cus1{
+    border: 1px solid aqua;
+    border-radius: 50px;
+    font-size: 27px;
+    font-family: verdana;
+    width: 19vw;
+    height: 10vh; 
+    background-color: white;
+
+
+}
+.button-cus1{
+    color: aqua;
+
+}
+.button-cus1:hover {
+    background-color: aqua;
+    color: white;
+
+}
+.button-cus1 a:hover{
+    color:white;
+}
+.center2{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+.back-img2{
+    background-image: url(assets/upcoming-banner.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    margin-top: 70px;
+
+}
+.hard-text2{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+    /* bottom: 1%; */
+    align-items: center;
+    background-color: white;
+    width: 35vw;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.testing{
+    background-image: url(./assets/perahera\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    width: 30vw;
+    height: 90vh;
+    margin-left:45%; 
+    top: 15%;
+    left: 0;
+ }
+
+.hard-text2 h1{
+    font-family: verdana;
+    align-items: center;
+    text-align: center;
+    font-size: 35px;
+    padding-top: 100px;
+}
+.hard-text2 button{
+    border: 1px solid  rgb(92, 198, 198);
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 545;
+    font-family: verdana;
+    width: 23vw;
+    height: 10vh; 
+    background-color: white;
+    color: rgb(92, 198, 198);
+
+}
+.hard-text2 button:hover {
+    background-color: aqua;
+    color: white;
+}
+
+
+
+.main4{
+    font-family: arial;
+    font-size: 23px;
+    align-items: center;
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    text-align: center;
+    width: 80vw;
+    gap: 50px;
+    margin-top: 60px;
+    margin: 80px;
+
+}
+.main4 P{
+    padding-top: 20px;
+}
+.holiday{
+    text-align: left;
+}
+
+.button-cus3{
+    border: 1px solid aqua;
+    border-radius: 50px;
+    font-size: 25px;
+    font-family: verdana;
+    width: 15vw;
+    height: 10vh; 
+    background-color: white;
+    color: aqua;
+}
+
+.button-cus3:hover {
+    background-color: aqua;
+    color: white;
+
+}
+
+.grid-container2{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 23vw 23vw 23vw;
+    grid-template-rows: 50vh 50vh 50vh ;
+    width: 90vw;
+    height: 180vh;
+    /* grid-column-gap: 30px; */
+    /* grid-row-gap: 70px; */
+    justify-content: center;
+    gap: 30px;
+}
+.unique-places{
+    background-image: url(assets/unique-places.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+
+}
+.unique-places{
+    /* font-size: 30px;  */
+    text-align: center;
+
+}
+.unique{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+
+}
+.unique strong{
+    font-size: 24px;
+    height: 70px;
+    padding-top: 7px;   
+}
+
+
+.travelagent{
+    background-image: url(assets/trav-agent.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+}
+.travelagent{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.travel{ 
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+
+}
+.travel strong{
+    font-size: 25px;
+    height: 70px;
+    padding-top: 7px;
+
+    
+}
+.pass{
+    background-image: url(assets/pass.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:100% ;
+    width: 100%;
+}
+.pass{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.passpor{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+     text-align: center;
+
+}
+.passpor strong{
+    font-size: 23px;
+    text-align: center;
+    height: 70px;
+    padding-top: 7px;
+    
+}
+
+
+.plane{
+    background-image: url(assets/plane.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:100% ;
+    width: 100%;
+}
+.plane{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.airplane{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+     text-align: center;
+}
+.airplane strong{
+    font-size: 24px;
+    height: 70px;
+    padding-top: 7px;
+    
+}
+
+.hotel{
+    background-image: url(assets/hotel.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:100% ;
+    width: 100%;
+}
+.hotel{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.hotelsuit{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+     text-align: center;
+}
+.hotelsuit strong{
+    font-size: 23px;
+    height: 70px;
+    padding-top: 7px;
+    
+}
+
+.tourist{
+    background-image: url(assets/tourist-g.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:100% ;
+    width: 100%;
+}
+.tourist{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.tour{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+     text-align: center;
+}
+.tour strong{
+    font-size: 24px;
+    height: 70px;
+    padding-top: 7px;
+    
+}
+
+.camping{
+    background-image: url(assets/camping\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:100% ;
+    width: 100%;
+}
+.camping{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.camp{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+     text-align: center;
+}
+.camp strong{
+    font-size:24px ;
+    height: 70px;
+    padding-top: 7px;
+    
+}
+
+.blacklisted{
+    background-image: url(assets/Blacklisted_Service_Providers\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:100% ;
+    width: 100%;
+}
+.blacklisted{
+    font-size: 30px; 
+    text-align: center;
+
+}
+.black{
+    display: flex;
+     flex-direction: column; 
+     align-items: center;
+     text-align: center;
+}
+.black strong{
+    font-size: 23px;
+    height: 70px;
+    padding-top: 7px;
+
+    
+}
+
+.main5{
+    
+    /* flex-direction: column; */
+    justify-content: center;
+    width: 80vw;
+    /* margin-top: 9%; */
+    margin-left: 10%;
+}
+.main5 h1{
+    font-size: 45px;
+    margin-left: 30px;
+}
+
+.main5-con{
+    /* display: grid; */
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 3%;
+    /* grid-template-areas:  "div1 div2 div3"; */
+
+}
+
+.div1{
+    position: relative;
+}
+
+.div1-img{
+    background-image: url(assets/Ramayana.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 22vw;
+   height: 55vh;
+    position: relative;
+    opacity: 0.9;
+
+}
+
+#ram{
+    position: absolute;
+    top: 65%;
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    /* width: 450px; */
+    
+}
+
+.div2{
+    position: relative;
+}
+
+.div2-img{
+    background-image: url(assets/Bubbhas-place\ \(1\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 25vw;
+    height: 55vh;
+    position: relative;
+}
+
+#budda{
+    position: absolute;
+    top: 65%;
+    text-align: center;
+    align-items: center;
+    color: white;
+    left: 15%;
+    font-size: 36px;
+    width: 190px;
+
+}
+
+.div3{
+    position: relative;
+}
+
+.div3-img{
+    background-image: url(assets/Welness.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 22vw;
+    height: 55vh;
+    position: relative;
+}
+
+#well{
+    position: absolute;
+    top: 65%;
+    text-align: center;
+    align-items: center;
+    color: white;
+    left: 9%;
+    font-size: 36px;
+    width: 200px;
+}
+.main6{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20%;
+    /* gap: 1px; */
+
+
+}
+#end{
+    margin-left: 100px;
+        
+}
+.main6-con{
+     display: flex;
+     justify-content: space-around;
+     gap: 10px;
+     padding-top: 50px;
+     /* opacity: 1;
+     transform: translatez(0);
+     transition-timing-function: calc(ease); */
+}
+
+.con1-img{
+    background-image: url(assets/Wilpaththu.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 22vw;
+    height: 42vh;
+    position: relative;
+}
+.con1 h1{
+    text-align: center;
+    align-items: center;
+    width: 300px;
+}
+.con2-img{
+    background-image: url(assets/end-final\ \(1\).png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 22vw;
+    height: 42vh;
+    position: relative;
+}
+.con2 h1{
+    text-align: center;
+    align-items: center;
+    width: 300px;
+}
+.con3-img{
+    background-image: url(assets/SLTPB_Web_icon_KEP\ \(2\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:22vw ;
+    height: 42vh;
+    position: relative;
+}
+.con3 h1{
+    text-align: center;
+    align-items: center;
+    width: 300px;
+}
+.con4-img{
+    background-image: url(assets/Promotional-Kit.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 22vw;
+    height: 42vh;
+    position: relative;
+}
+.con4 h1{
+    text-align: center;
+    align-items: center;
+    width: 300px;
+}
+.last{
+    text-align: center;
+    font-size: 20x;
+    margin-top: 10%;
+    margin-bottom: 1%;
+}
+
+footer{
+    background-color: teal;
+    color: white;
+    align-items: center;
+    bottom: 0;
+    /* position: fixed; */
+}
+.footer1{
+    display: flex;
+    justify-content: space-evenly;
+    /* border-bottom: 1px solid white; */
+    margin-bottom: 5%;
+    margin-top: 100px;
+    padding-top: 20px;
+}
+.img-con{
+    align-items: center;
+    color: white;
+}
+.firstul{
+    color: white;
+}
+.firstul ul{
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+}
+
+.secondul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer2{
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    border-top: 1px solid snow;
+    width: 90vw;
+    margin-left: 5vw;
+}
+
+#logo{
+    align-items: center;
+    gap: 10px;
+}
+
+
